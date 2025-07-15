@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Selamat Ulang Tahun!</title>
+  <style>
+    body {
+      background-image: url('https://images5.alphacoders.com/139/1393618.jpg'); background-size: cover; background-position: center;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      text-align: center;
+      padding: 40px;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    h1 {
+      color: #ff3399;
+      margin-bottom: 10px;
+    }
+
+    .puisi {
+      background: #fff;
+      border-radius: 16px;
+      padding: 30px;
+      max-width: 700px;
+      margin: 0 auto 30px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: left;
+      white-space: pre-wrap;
+    }
+
+    .img-birthday {
+      width: 250px;
+      margin: 30px auto;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.9em;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎉 Selamat Ulang Tahun, Sayangku Chika! 🎂</h1>
+  <p>Semoga selalu sehat, bahagia, dan sukses dalam setiap langkahmu! dan semoga tidak pernah berhenti sayang sama aku</p>
+
+  <div class="puisi">
+    Di antara langit yang mulai berwarna senja,<br>
+    hari ini, semesta berbisik pelan—<br>
+    tentang seorang bintang yang genap delapan belas,<br>
+    dan aku, yang masih mencintaimu dengan ikhlas<br><br>
+
+    Langkahmu kini semakin pasti,<br>
+    meski dunia belum selalu ramah,<br>
+    kau tetap bersinar bagai sang bidadari<br>
+    dan aku bangga,<br>
+    menjadi saksi dari tiap detik hidup mu yang berseri.<br><br>
+
+    Aku ingin menjadi rumah dari lelahmu,<br>
+    semangat saat harimu runtuh,<br>
+    tawa ketika gelap menyelimuti,<br>
+    dan diam yang mengerti,<br>
+    saat hatimu terlalu penuh untuk bicara.<br><br>
+
+    Namun dalam senyuman itu,<br>
+    ada sesak yang diam-diam tinggal,<br>
+    rasa takut—<br>
+    bukan pada perubahan atau waktu,<br>
+    tapi pada kemungkinan kehilanganmu.<br><br>
+
+    Aku tak sempurna, aku tahu,<br>
+    tapi cintaku bukanlah separuh jalan.<br>
+    Jika harus melawan jarak, waktu,<br>
+    atau bahkan diriku sendiri,<br>
+    akan kulakukan—demi tetap di sisimu.<br><br>
+
+    hari ini,<br>
+    tiup lah lilin dengan harapan yang tinggi,<br>
+    raih mimpi tanpa ragu,<br>
+    dan jika dunia terasa terlalu berat,<br>
+    aku di sini,<br>
+    tetap memelukmu dalam doa,<br>
+    dalam janji,<br>
+    dalam kesetiaan yang tak mengenal usia.<br><br>
+
+    Selamat ulang tahun,<br>
+    bintang kecilku yang mulai tumbuh dewasa. 🌹
+  </div>
+
+  <img src="https://media1.tenor.com/m/sM954kMJU-IAAAAd/genshin-impact-ororon.gif" alt="Birthday" class="img-birthday">
+
+  <footer>
+    Dari: Fachrul
+  </footer>
