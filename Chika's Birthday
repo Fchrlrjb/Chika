@@ -1,97 +1,75 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Selamat Ulang Tahun!</title>
-  <style>
-    body {
-      background-image: url('https://images5.alphacoders.com/139/1393618.jpg'); background-size: cover; background-position: center;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      text-align: center;
-      padding: 40px;
-      color: #333;
-      line-height: 1.6;
-    }
-
-    h1 {
-      color: #ff3399;
-      margin-bottom: 10px;
-    }
-
-    .puisi {
-      background: #fff;
-      border-radius: 16px;
-      padding: 30px;
-      max-width: 700px;
-      margin: 0 auto 30px;
-      box-shadow: 0 0 10px rgba(0,0,0,0.1);
-      text-align: left;
-      white-space: pre-wrap;
-    }
-
-    .img-birthday {
-      width: 250px;
-      margin: 30px auto;
-    }
-
-    footer {
-      margin-top: 40px;
-      font-size: 0.9em;
-      color: #555;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Surat untuk sayang</title>
+<meta name="claude:search" content="Surat cinta interaktif untuk sayang. Ketuk amplop untuk membuka, lalu baca isinya dengan latar langit malam, lentera terbang, dan gambar sederhana. Kartu ucapan romantis animasi.">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#1d2150;--sky2:#4a3b78;--paper:#fff6e9;--ink:#35294a;--rose:#e8607a;--lamp:#ffc76b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit}
+body{margin:0;min-height:100vh;background:linear-gradient(var(--sky),var(--sky2)) fixed;color:var(--paper);font:1.05rem/1.8 Lora,Georgia,serif;overflow-x:hidden}
+.lamp{position:fixed;bottom:-60px;width:22px;height:30px;border-radius:50% 50% 35% 35%;background:var(--lamp);box-shadow:0 0 24px var(--lamp);opacity:.75;animation:fly linear infinite;pointer-events:none}
+@keyframes fly{to{transform:translate(40px,-115vh)}}
+main{position:relative;max-width:34rem;margin:auto;padding:2rem 1.2rem;text-align:center}
+h1,h2{font-family:Caveat,cursive;font-weight:600;line-height:1.2}
+h1{font-size:3rem;margin:12vh 0 1rem}
+h2{font-size:2.1rem;color:var(--rose);margin:0}
+#env{border:0;background:none;cursor:pointer;width:min(16rem,80%);padding:0;animation:bob 2.5s ease-in-out infinite}
+#env:focus-visible{outline:3px solid var(--lamp)}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-2deg)}}
+svg{max-width:100%;display:block;margin:auto}
+.flap{transform-origin:100px 2px;transition:transform .6s}.note{opacity:0;transition:transform .8s .6s,opacity .2s .6s}.seal{transform-origin:100px 80px;transition:.4s}
+#env.open{animation:none}.open .flap{transform:scaleY(-1)}.open .note{opacity:1;transform:translateY(-75px)}.open .seal{opacity:0;transform:scale(2)}
+#cover{transition:opacity .5s}#cover.bye{opacity:0}
+#letter{display:none}
+.page{overflow-wrap:anywhere;background:var(--paper);color:var(--ink);border-radius:6px;padding:1.6rem 1.3rem;margin:0 0 45vh;opacity:0;transform:rotate(-1.5deg) scale(.92);transition:.9s}
+.page:nth-child(even){transform:rotate(1.5deg) scale(.92)}
+.page.on{opacity:1;transform:none}
+.page:last-child{margin-bottom:4rem}
+#love{font:600 1.6rem Caveat,cursive;background:var(--rose);color:#fff;border:0;border-radius:2rem;padding:.5rem 1.8rem;cursor:pointer}
+.heart{position:fixed;color:var(--rose);font-size:2rem;animation:fly 3s ease-out forwards;bottom:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.lamp,.heart{display:none}#env{animation:none}.page{opacity:1;transform:none;transition:none}}
+</style>
 </head>
 <body>
+<main>
+<section id="cover">
+<h1>Ada surat buat kamu, sayang</h1>
+<button id="env" aria-label="Buka surat"><svg viewBox="0 0 200 130" overflow="visible"><rect width="200" height="130" rx="8" fill="#e9d3b8"/><path class="flap" d="M2 2H198L100 78Z" fill="#f6e3c8" stroke="#c9a98a" stroke-width="3"/><g class="note"><rect x="22" y="14" width="156" height="100" rx="5" fill="#fff"/><path d="M42 36h116M42 50h116M42 64h80" stroke="#e8607a" stroke-width="3" stroke-linecap="round"/></g><path d="M0 8 100 80 200 8V122q0 8-8 8H8q-8 0-8-8Z" fill="#fff6e9" stroke="#c9a98a" stroke-width="3"/><path class="seal" d="M100 98C70 78 75 55 90 58q8 1 10 10 2-9 10-10c15-3 20 20-10 40Z" fill="#e8607a"/></svg></button>
+<p>Ketuk amplopnya</p>
+</section>
 
-  <h1>🎉 Selamat Ulang Tahun, Sayangku Chika! 🎂</h1>
-  <p>Semoga selalu sehat, bahagia, dan sukses dalam setiap langkahmu! dan semoga tidak pernah berhenti sayang sama aku</p>
+<section id="letter">
+<article class="page">
+<svg width="130" viewBox="0 0 120 80" aria-hidden="true"><circle cx="60" cy="40" r="28" fill="#ffc76b"/><circle cx="73" cy="32" r="25" fill="#fff6e9"/><path d="m20 18 3 7 7 3-7 3-3 7-3-7-7-3 7-3zM100 46l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#e8607a"/></svg>
+<h2>Hai, sayang</h2>
+<p>Aku bersyukur banget bisa ketemu kamu, kenal kamu, bahkan bisa jadi cowo kamu, walau rintangannya banyak diawal yg bikin aku down, insecure dll, tapi karena aku sabar dan dari kamu juga ada kemauan buat berubah alhamdullilah kita bisa bertahan sampai sekarang dan semoga bisa sampai halal selamanya.</p>
+</article>
 
-  <div class="puisi">
-    Di antara langit yang mulai berwarna senja,<br>
-    hari ini, semesta berbisik pelan—<br>
-    tentang seorang bintang yang genap delapan belas,<br>
-    dan aku, yang masih mencintaimu dengan ikhlas<br><br>
+<article class="page">
+<svg width="130" viewBox="0 0 120 80" aria-hidden="true"><path d="M20 30h50v25a20 20 0 0 1-20 20h-10a20 20 0 0 1-20-20zM70 38c22-4 22 26-2 22" fill="none" stroke="#35294a" stroke-width="5"/><path d="M34 22q-8-8 0-16M50 22q-8-8 0-16" fill="none" stroke="#e8607a" stroke-width="4" stroke-linecap="round"/></svg>
+<h2>Makasih ya</h2>
+<p>Sampe skrg aku masih gk nyangka bisa milikin kamu dan bisa bertahan sampai skrg, kamu juga hebatttt bisa perlahan berubah jadi makin lebih baikkk dan mau sama2 berproses jadi makin lebih baik, aku pun mulai membaik dari segi penghasilan berkat kamu nya juga mau sabarr dan dampingin aku terusss, makasih sayangggg</p>
+</article>
 
-    Langkahmu kini semakin pasti,<br>
-    meski dunia belum selalu ramah,<br>
-    kau tetap bersinar bagai sang bidadari<br>
-    dan aku bangga,<br>
-    menjadi saksi dari tiap detik hidup mu yang berseri.<br><br>
-
-    Aku ingin menjadi rumah dari lelahmu,<br>
-    semangat saat harimu runtuh,<br>
-    tawa ketika gelap menyelimuti,<br>
-    dan diam yang mengerti,<br>
-    saat hatimu terlalu penuh untuk bicara.<br><br>
-
-    Namun dalam senyuman itu,<br>
-    ada sesak yang diam-diam tinggal,<br>
-    rasa takut—<br>
-    bukan pada perubahan atau waktu,<br>
-    tapi pada kemungkinan kehilanganmu.<br><br>
-
-    Aku tak sempurna, aku tahu,<br>
-    tapi cintaku bukanlah separuh jalan.<br>
-    Jika harus melawan jarak, waktu,<br>
-    atau bahkan diriku sendiri,<br>
-    akan kulakukan—demi tetap di sisimu.<br><br>
-
-    hari ini,<br>
-    tiup lah lilin dengan harapan yang tinggi,<br>
-    raih mimpi tanpa ragu,<br>
-    dan jika dunia terasa terlalu berat,<br>
-    aku di sini,<br>
-    tetap memelukmu dalam doa,<br>
-    dalam janji,<br>
-    dalam kesetiaan yang tak mengenal usia.<br><br>
-
-    Selamat ulang tahun,<br>
-    bintang kecilku yang mulai tumbuh dewasa. 🌹
-  </div>
-
-  <img src="https://media1.tenor.com/m/sM954kMJU-IAAAAd/genshin-impact-ororon.gif" alt="Birthday" class="img-birthday">
-
-  <footer>
-    Dari: Fachrul
-  </footer>
+<article class="page">
+<svg width="130" viewBox="0 0 120 80" aria-hidden="true"><path d="M20 75V40l40-30 40 30v35z" fill="#ffc76b"/><path d="M12 45 60 8l48 37" fill="none" stroke="#35294a" stroke-width="5"/><path d="M60 68C40 54 44 40 53 42q5 1 7 7 2-6 7-7c9-2 13 12-7 26Z" fill="#e8607a"/></svg>
+<h2>Ke depannya</h2>
+<p>Kedepannya kita pasti bisa sukses bareng dan masih terus sama sama yaaa, kamu juga makin sayang aku, akupun samaaa, kamu makin cantikkk, aku makin mendingan walau lama prosesnya (apalagi soal badan kurus jirrrr susah bgt ini naikin bb). Kita udah sama2 punya penghasilan kannn makin dipermudah pasti prosesnya kita, apalagi sama2 tulus dan niatnya bener pasti makin dipermudahh kita. Makasih sayangggg udah stay sama aku yaaaa. Aku sayangggg bangetttt sama kamuuuuu 💞💞💞💞💞💞💞💞💞💞💞💞💞💞💞💞💞💞💞💞</p>
+<button id="love">Aku juga sayang kamu</button>
+</article>
+</section>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+for(let i=0;i<14;i++){const l=document.createElement('div');l.className='lamp';l.style.left=Math.random()*100+'vw';l.style.animationDuration=10+Math.random()*12+'s';l.style.animationDelay=-Math.random()*20+'s';l.style.scale=.5+Math.random();document.body.appendChild(l)}
+$('#env').onclick=()=>{const b=$('#env');if(b.disabled)return;b.disabled=true;b.classList.add('open');setTimeout(()=>$('#cover').classList.add('bye'),1700);setTimeout(()=>{$('#cover').style.display='none';$('#letter').style.display='block';scrollTo(0,0);
+const o=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.2});
+document.querySelectorAll('.page').forEach(p=>o.observe(p))},2200)};
+$('#love').onclick=e=>{e.target.textContent='Yeay, peluk jauh!';for(let i=0;i<25;i++){const h=document.createElement('span');h.className='heart';h.textContent='♥';h.style.left=Math.random()*95+'vw';h.style.animationDelay=Math.random()+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),4500)}};
+</script>
+</body>
+</html>
